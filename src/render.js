@@ -75,7 +75,7 @@ function jsonLd(lang) {
     image: `${SITE}/img/og.png`,
     jobTitle: content[lang].hero.roles[0],
     address: { '@type': 'PostalAddress', addressLocality: 'Leverkusen', addressCountry: 'DE' },
-    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Al-Baath University' },
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'University of Homs' },
     knowsLanguage: ['ar', 'de', 'en'],
     knowsAbout: [...SKILLS.infra, ...SKILLS.soft].map(([n]) => n),
     sameAs: [CONTACT.github, CONTACT.linkedin],

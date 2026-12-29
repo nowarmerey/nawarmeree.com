@@ -71,7 +71,7 @@ const CV = {
       },
     ],
     edu: [
-      { t: 'Bachelor of Engineering, Informatik-Ingenieurwesen', w: 'Albaath Universität, Homs · Softwaretechnik und Informationssysteme · 5-jähriges Studium', d: '2019' },
+      { t: 'Bachelor of Engineering, Informatik-Ingenieurwesen', w: 'Universität Homs · Softwaretechnik und Informationssysteme · 5-jähriges Studium', d: '2019' },
       { t: 'Zeugnisbewertung der ZAB (KMK)', w: 'Reg.-Nr. LN2024/1318-1', d: '2024' },
     ],
     skills: [
@@ -141,7 +141,7 @@ const CV = {
       },
     ],
     edu: [
-      { t: 'Bachelor of Engineering, Computer Engineering', w: 'Al-Baath University, Homs · Software Engineering & Information Systems · 5-year program', d: '2019' },
+      { t: 'Bachelor of Engineering, Computer Engineering', w: 'University of Homs · Software Engineering & Information Systems · 5-year program', d: '2019' },
       { t: 'Degree evaluation by the ZAB (KMK), Germany', w: 'Reg.-No. LN2024/1318-1', d: '2024' },
     ],
     skills: [

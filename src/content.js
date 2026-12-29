@@ -140,7 +140,7 @@ export const content = {
       to: 'Leverkusen, Germany',
       stamp: 'RECOGNIZED',
       stations: [
-        { y: '2019', t: 'B.Eng. Computer Engineering', d: 'Software Engineering & Information Systems — Al-Baath University, Homs. Five-year full-time program.' },
+        { y: '2019', t: 'B.Eng. Computer Engineering', d: 'Software Engineering & Information Systems — University of Homs. Five-year full-time program.' },
         { y: '2021–25', t: 'System Administrator · Sada', d: 'Built and ran the complete IT infrastructure of a 1,200-employee plant.' },
         { y: '2024', t: 'Degree recognized in Germany', d: 'Evaluated by the ZAB (KMK) — Reg.-No. LN2024/1318-1.' },
         { y: 'Dec 2025', t: 'Internship · Berger IT Services, Lahr', d: 'End-user support by phone & remote, Microsoft 365 rollout, antivirus & cloud backup, IT relocation for a kindergarten administration.' },
@@ -152,7 +152,7 @@ export const content = {
       title: 'Handshake: verified.',
       flip: 'Tap to flip',
       cards: [
-        { t: 'B.Eng. Computer Engineering', s: 'Al-Baath University', b: 'Graduated 26.05.2019 · 5-year full-time program · Software Engineering & Information Systems' },
+        { t: 'B.Eng. Computer Engineering', s: 'University of Homs', b: 'Graduated 26.05.2019 · 5-year full-time program · Software Engineering & Information Systems' },
         { t: 'Degree evaluation', s: 'ZAB · KMK', b: 'Reg.-No. LN2024/1318-1 · Bonn, 07.05.2024 · digitally sealed and verifiable' },
         { t: 'Internship certificate', s: 'Berger IT Services', b: 'Lahr · 08.12.–12.12.2025 · IT support, Microsoft 365, cloud backup, infrastructure move' },
       ],
@@ -293,7 +293,7 @@ export const content = {
       to: 'Leverkusen, Deutschland',
       stamp: 'ANERKANNT',
       stations: [
-        { y: '2019', t: 'B.Eng. Informatik-Ingenieurwesen', d: 'Softwaretechnik und Informationssysteme – Albaath Universität, Homs. 5-jähriges Vollzeitstudium.' },
+        { y: '2019', t: 'B.Eng. Informatik-Ingenieurwesen', d: 'Softwaretechnik und Informationssysteme – Universität Homs. 5-jähriges Vollzeitstudium.' },
         { y: '2021–25', t: 'Systemadministrator · Sada', d: 'Aufbau und Betrieb der kompletten IT-Infrastruktur eines Werks mit 1.200 Mitarbeitenden.' },
         { y: '2024', t: 'Abschluss in Deutschland bewertet', d: 'Zeugnisbewertung durch die ZAB (KMK) – Reg.-Nr. LN2024/1318-1.' },
         { y: 'Dez. 2025', t: 'Praktikum · Berger IT Services, Lahr', d: 'Endanwender-Support per Telefon & Remote, Microsoft-365-Einführung, Antivirus & Cloud-Backup, IT-Umzug einer Kindergartenverwaltung.' },
@@ -305,7 +305,7 @@ export const content = {
       title: 'Handshake: verifiziert.',
       flip: 'Zum Umdrehen tippen',
       cards: [
-        { t: 'B.Eng. Informatik-Ingenieurwesen', s: 'Albaath Universität', b: 'Abschluss 26.05.2019 · 5-jähriges Vollzeitstudium · Softwaretechnik und Informationssysteme' },
+        { t: 'B.Eng. Informatik-Ingenieurwesen', s: 'Universität Homs', b: 'Abschluss 26.05.2019 · 5-jähriges Vollzeitstudium · Softwaretechnik und Informationssysteme' },
         { t: 'Zeugnisbewertung', s: 'ZAB · KMK', b: 'Reg.-Nr. LN2024/1318-1 · Bonn, 07.05.2024 · digital gesiegelt und überprüfbar' },
         { t: 'Praktikumsbestätigung', s: 'Berger IT Services', b: 'Lahr · 08.12.–12.12.2025 · IT-Support, Microsoft 365, Cloud-Backup, Infrastruktur-Umzug' },
       ],
@@ -446,7 +446,7 @@ export const content = {
       to: 'ليفركوزن، ألمانيا',
       stamp: 'معترف به',
       stations: [
-        { y: '2019', t: 'بكالوريوس هندسة المعلوماتية', d: 'هندسة البرمجيات ونظم المعلومات — جامعة البعث، حمص. دراسة نظامية لمدة 5 سنوات.' },
+        { y: '2019', t: 'بكالوريوس هندسة المعلوماتية', d: 'هندسة البرمجيات ونظم المعلومات — جامعة حمص. دراسة نظامية لمدة 5 سنوات.' },
         { y: '2021–25', t: 'مدير أنظمة · Sada', d: 'بناء وتشغيل البنية التقنية الكاملة لمصنع يضم 1,200 موظف.' },
         { y: '2024', t: 'الاعتراف بالشهادة في ألمانيا', d: 'تقييم الشهادة من ZAB (KMK) — رقم التسجيل LN2024/1318-1.' },
         { y: 'كانون الأول 2025', t: 'تدريب · Berger IT Services، Lahr', d: 'دعم المستخدمين هاتفياً وعن بُعد، إعداد Microsoft 365، مكافحة الفيروسات والنسخ السحابي، ونقل البنية التقنية لإدارة روضة أطفال.' },
@@ -458,7 +458,7 @@ export const content = {
       title: 'المصافحة: تم التحقق.',
       flip: 'اضغط للقلب',
       cards: [
-        { t: 'بكالوريوس هندسة المعلوماتية', s: 'جامعة البعث', b: 'تاريخ التخرج 26.05.2019 · دراسة نظامية 5 سنوات · هندسة البرمجيات ونظم المعلومات' },
+        { t: 'بكالوريوس هندسة المعلوماتية', s: 'جامعة حمص', b: 'تاريخ التخرج 26.05.2019 · دراسة نظامية 5 سنوات · هندسة البرمجيات ونظم المعلومات' },
         { t: 'تقييم الشهادة', s: 'ZAB · KMK', b: 'رقم التسجيل LN2024/1318-1 · بون، 07.05.2024 · مختومة رقمياً وقابلة للتحقق' },
         { t: 'شهادة التدريب العملي', s: 'Berger IT Services', b: 'Lahr · 08.12.–12.12.2025 · دعم تقني، Microsoft 365، نسخ سحابي، نقل بنية تحتية' },
       ],
